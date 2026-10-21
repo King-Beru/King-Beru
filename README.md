@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Harshit
 - 👀 I’m interested in nanotech and AI
-- 🌱 I’m currently learning Python and MYSQL
+- 🌱 I’m currently learning C.
 - 😄 Pronouns: Lord
 - ⚡ Fun fact: I am fact of fun.
 <!---
